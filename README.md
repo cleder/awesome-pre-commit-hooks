@@ -12,12 +12,13 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 - [Languages](#languages)
   - [🔩 C / C++ (`cpp`)](#-c--c-cpp)
   - [🎨 CSS / SCSS / Sass (`css`)](#-css--scss--sass-css)
+  - [📊 CSV (`csv`)](#-csv-csv)
   - [🐳 Docker (`docker`)](#-docker-docker)
   - [🔐 Env / Dotenv Files (`env`)](#-env--dotenv-files-env)
   - [🐹 Go (`go`)](#-go-go)
   - [💧 Groovy (`groovy`)](#-groovy-groovy)
   - [🖼️ Images (`img`)](#-images-img)
-  - [🟨 JavaScript (`js`)](#-javascript-js)
+  - [🟨 JavaScript / TypeScript (`js`)](#-javascript--typescript-js)
   - [🟣 Kotlin (`kt`)](#-kotlin-kt)
   - [🌙 Lua (`lua`)](#-lua-lua)
   - [🛠️ Makefiles (`make`)](#-makefiles-make)
@@ -36,7 +37,6 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
   - [📖 LaTeX (`tex`)](#-latex-tex)
   - [🏗️ Terraform (`tf`)](#-terraform-tf)
   - [🔧 TOML (`toml`)](#-toml-toml)
-  - [🔷 TypeScript (`ts`)](#-typescript-ts)
   - [📄 YAML (`yaml`)](#-yaml-yaml)
 - [Frameworks](#frameworks)
   - [🤖 Ansible (`ansible`)](#-ansible-ansible)
@@ -56,7 +56,8 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 - [codespell](https://github.com/codespell-project/codespell) — check code for common misspellings
 - [detect-secrets](https://github.com/Yelp/detect-secrets) — An enterprise friendly way of detecting and preventing secrets in code.
 - [gitleaks](https://github.com/gitleaks/gitleaks) — Find secrets with Gitleaks 🔑
-- [jscpd](https://github.com/kucherenko/jscpd) — Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
+- [jscpd](https://github.com/kucherenko/jscpd) — Copy/paste detector for source code.
+  220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
 - [lychee](https://github.com/lycheeverse/lychee) — ⚡ Fast, async, stream-based link checker written in Rust.
   Finds broken URLs and mail addresses inside Markdown, HTML, reStructuredText, websites and more!
 - [pre-commit-hooks](https://github.com/pre-commit/pre-commit-hooks) — Some out-of-the-box hooks for pre-commit
@@ -82,6 +83,12 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 
 - [pre-commit-stylelint](https://github.com/thibaudcolas/pre-commit-stylelint) — Mirrors all Stylelint releases for the pre-commit hooks framework.
 
+### 📊 CSV (`csv`)
+
+- ⚗️ [csv-quality-gate](https://github.com/hermes-labs-ai/csv-quality-gate) — csv-quality-gate is a command-line data quality gate that runs CSV preflight validation, failing fast before an ML or LLM pipeline ingests broken, incomplete, duplicated, or junk input.
+  It checks missing columns, empty files, empty cells, and duplicate rows, returning pass, warn, or fail with matching exit codes.
+  Stdlib-only, CI-ready.
+
 ### 🐳 Docker (`docker`)
 
 - [checkov](https://github.com/bridgecrewio/checkov) — Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew.
@@ -104,10 +111,9 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 
 - [oxipng](https://github.com/oxipng/oxipng) — Multithreaded PNG optimizer written in Rust
 
-### 🟨 JavaScript (`js`)
+### 🟨 JavaScript / TypeScript (`js`)
 
 - [mirrors-oxlint](https://github.com/oxc-project/mirrors-oxlint)
-- [mirrors-prettier](https://github.com/pre-commit/mirrors-prettier) — mirror of the `prettier` npm package for pre-commit
 - [pre-commit](https://github.com/biomejs/pre-commit) — Biome's pre-commit hooks.
 
 ### 🟣 Kotlin (`kt`)
@@ -147,8 +153,9 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 
 ### 🐍 Python (`py`)
 
-- [absolufy-imports](https://github.com/MarcoGorelli/absolufy-imports) — Automatically convert relative imports to absolute
+- ⚗️ [auto-walrus](https://github.com/MarcoGorelli/auto-walrus) — Automatically use the awesome walrus operator
 - 🕰️ [bandit](https://github.com/PyCQA/bandit) — Bandit is a tool designed to find common security issues in Python code.
+- ⚗️ [biston](https://github.com/mojzis/biston) — Structural clone detector for Python
 - 🕰️ [black-pre-commit-mirror](https://github.com/psf/black-pre-commit-mirror)
 - [blacken-docs](https://github.com/adamchainz/blacken-docs) — Run `black` on python code blocks in documentation files
 - ⚗️ [check_all](https://github.com/fzimmermann89/check_all) — Pre-commit hook to check if __all__ is populated correctly in __init__.py
@@ -167,12 +174,14 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 - [pyprojectsort](https://github.com/kieran-ryan/pyprojectsort) — Formatter for pyproject.toml files
 - [pyrefly-pre-commit](https://github.com/facebook/pyrefly-pre-commit) — A pre-commit hook for Pyrefly.
 - 🕰️ [pyright-python](https://github.com/RobertCraigie/pyright-python) — Python command line wrapper for pyright, a static type checker
+- ⚗️ [pytest-mrt](https://github.com/croc100/pytest-mrt) — Catch database migration rollback failures before they reach production
 - 🕰️ [pyupgrade](https://github.com/asottile/pyupgrade) — A tool (and pre-commit hook) to automatically upgrade syntax for newer versions of the language.
 - [removestar](https://github.com/asmeurer/removestar) — Tool to automatically replace 'import *' in Python files with explicit imports
 - [ruff-pre-commit](https://github.com/astral-sh/ruff-pre-commit) — A pre-commit hook for Ruff.
 - [safelint](https://github.com/shelkesays/safelint) — SafeLint enforces safety-critical coding practices inspired by Gerard J. Holzmann’s “Power of Ten” rules, adapted for modern AI-assisted software development.
 - [ty-pre-commit](https://github.com/astral-sh/ty-pre-commit) — A pre-commit hook for ty.
 - [unexport](https://github.com/hakancelikdev/unexport) — :eight_spoked_asterisk: Unexport is a linter that tries to keep the __all__ in your Python modules always up to date.
+- ⚗️ [unref-pre-commit](https://github.com/Apakottur/unref-pre-commit) — A pre-commit hook for unref, installed from the prebuilt wheels on PyPI.
 - [uv-pre-commit](https://github.com/astral-sh/uv-pre-commit)
 - [validate-pyproject](https://github.com/abravalheri/validate-pyproject) — Validation library for simple check on `pyproject.toml`
 - [zuban-pre-commit](https://github.com/zubanls/zuban-pre-commit) — pre-commit hooks for Zuban
@@ -208,7 +217,7 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 
 - [sqlfluff](https://github.com/sqlfluff/sqlfluff) — A modular SQL linter and auto-formatter with support for multiple dialects and templated code.
 - [sqlfmt](https://github.com/tconbeer/sqlfmt) — sqlfmt formats your dbt SQL files so you don't have to
-- [squawk](https://github.com/sbdchd/squawk) — 🐘 Linter for Postgres migrations & SQL
+- [squawk](https://github.com/sbdchd/squawk) — 🐘 Linter, Code Formatter, and Language Server for Postgres migrations & SQL
 
 ### 🐦 Swift (`swift`)
 
@@ -231,16 +240,10 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 - [tombi-pre-commit](https://github.com/tombi-toml/tombi-pre-commit) — A pre-commit hook for Tombi.
 - [toml-tidy](https://github.com/AndrewDongminYoo/toml-tidy) — Sort TOML keys while preserving table hierarchy and source formatting where tomlkit supports it.
 
-### 🔷 TypeScript (`ts`)
-
-- [mirrors-eslint](https://github.com/pre-commit/mirrors-eslint) — Mirror of eslint node package for pre-commit.
-- [mirrors-prettier](https://github.com/pre-commit/mirrors-prettier) — mirror of the `prettier` npm package for pre-commit
-- [pre-commit](https://github.com/biomejs/pre-commit) — Biome's pre-commit hooks.
-
 ### 📄 YAML (`yaml`)
 
 - [ryl-pre-commit](https://github.com/owenlamont/ryl-pre-commit) — Pre-commit hook for ryl
-- [yamlfmt](https://github.com/google/yamlfmt) — An extensible command line tool or library to format yaml files.
+- 🕰️ [yamlfmt](https://github.com/google/yamlfmt) — An extensible command line tool or library to format yaml files.
 
 ---
 
@@ -272,7 +275,7 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 - [django-urlconfchecks](https://github.com/AliSayyah/django-urlconfchecks) — A package for type-checking the URLs and associated views for Django
 - [djLint](https://github.com/djlint/djLint) — HTML template formatter and linter for Django, Jinja, Twig, Nunjucks, Handlebars, Mustache, Liquid, Go templates, Angular, Tera, Askama and Mako.
   Formats markup and template syntax together, and lints for accessibility, correctness and style.
-  CLI, pre-commit hook and VS Code extension.
+  CLI, language server (LSP), pre-commit hook, VS Code and Zed extensions, and plugins for AI coding agents.
 - [pre-commit-hooks-django](https://github.com/ecugol/pre-commit-hooks-django) — Some useful hooks for Django development
 - [pytest-mrt](https://github.com/croc100/pytest-mrt) — Catch database migration rollback failures before they reach production
 
@@ -303,7 +306,7 @@ Hooks are included by default unless marked otherwise: 🕰️ legacy (supersede
 
 ### ⚛️ React (`react`)
 
-> Recommended language(s): js, ts, css.
+> Recommended language(s): js, css.
 
 - __local__
 
